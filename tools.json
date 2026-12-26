@@ -1,0 +1,190 @@
+[
+ {
+  "name": "Conversion rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Orders",
+    "default": 486.0
+   },
+   {
+    "label": "Sessions",
+    "default": 28400.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Average order value",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 31600.0
+   },
+   {
+    "label": "Orders",
+    "default": 486.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Revenue per session",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 31600.0
+   },
+   {
+    "label": "Sessions",
+    "default": 28400.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Ad return on spend",
+  "unit": "x",
+  "fields": [
+   {
+    "label": "Ad revenue (\u20ac)",
+    "default": 19800.0
+   },
+   {
+    "label": "Ad spend (\u20ac)",
+    "default": 6200.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Acquisition cost",
+  "unit": "\u20ac/order",
+  "fields": [
+   {
+    "label": "Ad spend (\u20ac)",
+    "default": 6200.0
+   },
+   {
+    "label": "New orders",
+    "default": 318.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Cart abandonment",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Abandoned carts",
+    "default": 1240.0
+   },
+   {
+    "label": "Carts started",
+    "default": 1726.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Return cost monthly",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Returns",
+    "default": 44.0
+   },
+   {
+    "label": "Cost per return (\u20ac)",
+    "default": 11.5
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Shipping margin",
+  "unit": "\u20ac/order",
+  "fields": [
+   {
+    "label": "Shipping charged (\u20ac)",
+    "default": 4.9
+   },
+   {
+    "label": "Shipping cost (\u20ac)",
+    "default": 6.3
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Repeat purchase rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Repeat customers",
+    "default": 168.0
+   },
+   {
+    "label": "Customers",
+    "default": 486.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Email revenue share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Email revenue (\u20ac)",
+    "default": 6320.0
+   },
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 31600.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Break-even ad spend",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Orders",
+    "default": 486.0
+   },
+   {
+    "label": "Margin per order (\u20ac)",
+    "default": 24.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Contribution per order",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "AOV (\u20ac)",
+    "default": 65.0
+   },
+   {
+    "label": "Product cost (\u20ac)",
+    "default": 31.0
+   },
+   {
+    "label": "Shipping net (\u20ac)",
+    "default": 1.4
+   },
+   {
+    "label": "Fees (\u20ac)",
+    "default": 2.1
+   }
+  ],
+  "expr": "a-b-c-d"
+ }
+]
